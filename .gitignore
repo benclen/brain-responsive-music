@@ -1,0 +1,38 @@
+# Data files
+data/
+*.mat
+*.csv
+*.edf
+
+# Log files
+*.log
+*.txt
+brainflow_log.txt
+
+# MATLAB temporary files
+*.asv
+*.m~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Large binary files
+*.pdf
+docs/research/*.pdf
+!docs/README.md
+
+# Temporary experiment outputs
+temp/
+scratch/
+
+# Python (if using BrainFlow Python scripts)
+__pycache__/
+*.py[cod]
+venv/
+.env
