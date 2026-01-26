@@ -36,3 +36,7 @@ __pycache__/
 *.py[cod]
 venv/
 .env
+
+# Claude
+CLAUDE.md
+
